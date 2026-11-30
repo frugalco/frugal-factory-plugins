@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frugal": {
+      "type": "http",
+      "url": "https://app.frugal.co/mcp"
+    }
+  }
+}
