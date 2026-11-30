@@ -1,0 +1,17 @@
+{
+  "name": "frugal",
+  "version": "0.1.0",
+  "description": "Cloud and AI cost context from Frugal for Droid.",
+  "author": {
+    "name": "Frugal"
+  },
+  "homepage": "https://frugal.co",
+  "repository": "https://github.com/frugalco/frugal-factory-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "cost",
+    "finops",
+    "frugal",
+    "mcp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "frugal-factory-plugins",
+  "description": "Frugal plugins for Factory Droid",
+  "owner": { "name": "Frugal" },
+  "plugins": [
+    {
+      "name": "frugal",
+      "source": "./plugins/frugal",
+      "description": "Cloud and AI cost context from Frugal: cost Q&A, plan and PR cost reviews, instrumentation, and the Frugal Fix intake and implement loop.",
+      "category": "productivity",
+      "tags": ["cost", "finops", "frugal"]
+    }
+  ]
+}
