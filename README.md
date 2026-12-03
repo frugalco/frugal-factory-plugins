@@ -80,6 +80,11 @@ default the pull request body closes the issue.
 
 See [DESIGN.md](DESIGN.md) for how the plugin and the loop fit together.
 
+## Contributing
+
+Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+Report security problems privately as [SECURITY.md](SECURITY.md) describes.
+
 ## License
 
 [Apache-2.0](LICENSE)
