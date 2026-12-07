@@ -8,9 +8,12 @@ how Frugal plugs into a software factory.
 
 ## Principles
 
-1. **The plugin is thin; the behavior is served by Frugal.** Every skill and
-   droid starts by loading Frugal's current playbook
-   (`frugal skill <name>-instructions`). The plugin decides *when* to run a
+1. **The plugin is thin; the behavior is served by Frugal.** Every droid and
+   the intake skill start by loading Frugal's current playbook
+   (`frugal skill <name>-instructions`). The review skill leaves that to the
+   `frugal-reviewer` droid. The implement-fix skill loads no playbook: it
+   works from the issue and uses Frugal only to check the fix's state
+   (`fix get`, `fix ignore`). The plugin decides *when* to run a
    playbook and *where its output goes* (a PR, an issue, a comment); Frugal
    decides *what to do*. A playbook change ships without a plugin release.
 2. **Frugal holds the fix state.** Linking, taken-in, resolved, ignored and

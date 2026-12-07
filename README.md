@@ -5,8 +5,10 @@ from [Frugal](https://frugal.co): answers about your cloud and AI spend, cost
 reviews of plans and pull requests, Frugal metrics in your code, and a loop that
 turns Frugal fixes into issues and pull requests.
 
-The plugin is thin. Each skill and droid loads Frugal's current playbook from
-the Frugal MCP server, so behavior improves without a plugin release.
+The plugin is thin. The droids and the intake skill load Frugal's current
+playbook from the Frugal MCP server, and the review skill does so through the
+reviewer droid, so behavior improves without a plugin release. The
+implement-fix skill works from the issue intake opened.
 
 ## Install
 
